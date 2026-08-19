@@ -1,0 +1,30 @@
+[
+  {
+    "id": "web-development",
+    "name": "Web Development",
+    "summary": "Fast, accessible React and Node applications built to be maintained by a small team.",
+    "from": "From $2,400",
+    "deliverables": ["React / Node build", "Responsive, accessible UI", "Deployment and handover docs"]
+  },
+  {
+    "id": "product-design",
+    "name": "Product & Editorial Design",
+    "summary": "Design systems, landing pages and publication layouts with an editorial sensibility.",
+    "from": "From $1,600",
+    "deliverables": ["Design system and tokens", "Key screen designs", "Component specifications"]
+  },
+  {
+    "id": "content-strategy",
+    "name": "Content & SEO Strategy",
+    "summary": "Topic architecture, editorial calendars and on-page SEO for founder-led blogs.",
+    "from": "From $900",
+    "deliverables": ["Keyword and topic map", "Three-month calendar", "On-page SEO audit"]
+  },
+  {
+    "id": "consulting",
+    "name": "Advisory Calls",
+    "summary": "A focused hour on pricing, positioning or an architecture decision you are stuck on.",
+    "from": "$180 / hour",
+    "deliverables": ["60-minute call", "Written summary", "Follow-up email support"]
+  }
+]

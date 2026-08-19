@@ -1,0 +1,38 @@
+[
+  {
+    "id": "calm-interfaces",
+    "title": "Calm Interfaces",
+    "subtitle": "A field guide to restrained, editorial product design",
+    "price": "$29",
+    "pages": 164,
+    "highlights": [
+      "Type scales, spacing systems and colour restraint",
+      "38 annotated before-and-after redesigns",
+      "A reusable design-token starter kit"
+    ]
+  },
+  {
+    "id": "freelance-playbook",
+    "title": "The Freelance Playbook",
+    "subtitle": "Pricing, proposals and clients who pay on time",
+    "price": "$39",
+    "pages": 210,
+    "highlights": [
+      "Value-based pricing frameworks with real numbers",
+      "Proposal, contract and scope-change templates",
+      "Scripts for raising rates with existing clients"
+    ]
+  },
+  {
+    "id": "ship-in-two-weeks",
+    "title": "Ship in Two Weeks",
+    "subtitle": "A constraint-driven method for finishing side projects",
+    "price": "$19",
+    "pages": 98,
+    "highlights": [
+      "The fourteen-day scoping worksheet",
+      "Launch checklist for solo builders",
+      "Case studies from six shipped projects"
+    ]
+  }
+]
