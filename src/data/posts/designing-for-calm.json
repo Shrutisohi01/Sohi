@@ -1,0 +1,27 @@
+{
+  "id": "001",
+  "slug": "designing-for-calm",
+  "title": "Designing for Calm: Lessons from a Year of Shipping Quiet Software",
+  "excerpt": "Restraint is a feature. Notes on typography, whitespace and the discipline of removing things until only the essential remains.",
+  "content": "There is a certain kind of software that feels like a well-lit room. Nothing shouts. Nothing blinks for attention. You walk in, do the thing you came to do, and leave slightly calmer than you arrived.\n\n## Start with the reading experience\n\nBefore colour, before components, before a single animation curve — decide how a paragraph should feel. A measure of 62 to 72 characters, generous leading, and a type scale that steps rather than jumps. Everything else is decoration on top of that decision.\n\n## Remove until it hurts, then add one thing back\n\nMost interfaces are a pile of good intentions. Each element was added by someone solving a real problem, and yet together they form noise. The discipline is not in adding thoughtfully; it is in removing repeatedly and living with the discomfort for a week.\n\n## Motion as punctuation\n\nAnimation should behave like a comma, not an exclamation mark. If a transition draws attention to itself, it has failed. Two hundred milliseconds, an ease-out curve, and never more than one moving thing at a time.\n\nCalm is not minimalism for its own sake. It is a promise that the product respects the reader's attention — and attention, more than any metric, is the thing worth protecting.",
+  "coverImage": null,
+  "category": "Design",
+  "tags": [
+    "design systems",
+    "typography",
+    "product"
+  ],
+  "author": {
+    "name": "Shruti Sohi",
+    "role": "Writer & independent developer",
+    "avatar": null
+  },
+  "publishedAt": "2026-08-02T09:00:00.000Z",
+  "updatedAt": "2026-08-02T09:00:00.000Z",
+  "readingTime": "7 min read",
+  "featured": true,
+  "status": "published",
+  "seoTitle": "Designing for Calm: Lessons from a Year of Shipping Quiet Software — Shruti Sohi",
+  "seoDescription": "Restraint is a feature. Notes on typography, whitespace and the discipline of removing things until only the essential remains.",
+  "canonicalUrl": "/blog/designing-for-calm"
+}

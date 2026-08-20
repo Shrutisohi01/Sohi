@@ -1,4 +1,6 @@
 export type {
+  BlogImage,
+  BlogSection,
   TaxonomyArchive,
   TaxonomyKind,
   PaginatedPosts,

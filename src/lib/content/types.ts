@@ -12,6 +12,18 @@ export const postAuthorSchema = z.object({
 
 export const postStatusSchema = z.enum(["draft", "published"]);
 
+export const blogImageSchema = z.object({
+  src: z.string(),
+  alt: z.string(),
+  caption: z.string().optional(),
+});
+
+export const blogSectionSchema = z.object({
+  heading: z.string(),
+  body: z.string(),
+  images: z.array(blogImageSchema),
+});
+
 export const affiliateProductSchema = z.object({
   productName: z.string(),
   description: z.string(),
@@ -28,8 +40,9 @@ export const postSchema = z.object({
   slug: z.string(),
   title: z.string(),
   excerpt: z.string(),
-  /** Markdown source. Rendered by <Markdown /> — never HTML strings. */
-  content: z.string(),
+  /** Legacy Markdown source. New posts can use `sections` instead. */
+  content: z.string().default(""),
+  sections: z.array(blogSectionSchema).default([]),
   coverImage: z.string().nullable().default(null),
   category: z.string(),
   tags: z.array(z.string()).default([]),
@@ -47,10 +60,12 @@ export const postSchema = z.object({
 
 export type PostAuthor = z.infer<typeof postAuthorSchema>;
 export type PostStatus = z.infer<typeof postStatusSchema>;
+export type BlogImage = z.infer<typeof blogImageSchema>;
+export type BlogSection = z.infer<typeof blogSectionSchema>;
 export type AffiliateProduct = z.infer<typeof affiliateProductSchema>;
 export type Post = z.infer<typeof postSchema>;
 
-export type PostSummary = Omit<Post, "content">;
+export type PostSummary = Omit<Post, "content" | "sections">;
 
 export type PostQuery = {
   category?: string;

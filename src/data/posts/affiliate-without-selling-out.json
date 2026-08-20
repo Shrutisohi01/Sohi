@@ -1,0 +1,49 @@
+{
+  "id": "004",
+  "slug": "affiliate-without-selling-out",
+  "title": "Affiliate Income Without Selling Out Your Readers",
+  "excerpt": "Recommend only what you use, disclose early, and treat every link as a small loan against your credibility.",
+  "content": "Affiliate revenue is one of the few income streams that scales with trust rather than with hours. Which is exactly why it is so easy to ruin.\n\n## Only recommend tools you have paid for\n\nIf you would not spend your own money on it, it does not belong in a post. This one rule eliminates about ninety percent of the offers that land in my inbox.\n\n## Disclose above the fold\n\nPut the disclosure where the reader meets it first, not buried at the bottom in grey text. Readers forgive commerce; they do not forgive being managed.\n\n## Write the honest downside\n\nEvery recommendation includes what the tool is bad at. Counter-intuitively, the posts with the harshest criticism convert best — because they read like a friend talking, not a brochure.",
+  "coverImage": null,
+  "category": "Business",
+  "tags": [
+    "affiliate",
+    "trust",
+    "monetisation"
+  ],
+  "author": {
+    "name": "Shruti Sohi",
+    "role": "Writer & independent developer",
+    "avatar": null
+  },
+  "publishedAt": "2026-06-18T09:00:00.000Z",
+  "updatedAt": "2026-06-18T09:00:00.000Z",
+  "readingTime": "5 min read",
+  "featured": false,
+  "status": "published",
+  "seoTitle": "Affiliate Income Without Selling Out Your Readers — Shruti Sohi",
+  "seoDescription": "Recommend only what you use, disclose early, and treat every link as a small loan against your credibility.",
+  "canonicalUrl": "/blog/affiliate-without-selling-out",
+  "affiliateProducts": [
+    {
+      "productName": "ConvertKit",
+      "description": "An email platform that keeps the writing-to-newsletter workflow simple without burying the important parts.",
+      "image": "hero.jpg",
+      "merchant": "ConvertKit",
+      "affiliateUrl": "https://convertkit.com/?via=shruti",
+      "price": "$25/mo",
+      "rating": 4.8,
+      "disclosureText": "This section includes affiliate links. If you buy through them, I may earn a commission at no extra cost to you."
+    },
+    {
+      "productName": "Plausible",
+      "description": "Lightweight analytics for readers who prefer a calm dashboard over a maze of charts.",
+      "image": "ebook.jpg",
+      "merchant": "Plausible",
+      "affiliateUrl": "https://plausible.io/?via=shruti",
+      "price": "$9/mo",
+      "rating": 4.7,
+      "disclosureText": "This section includes affiliate links. If you buy through them, I may earn a commission at no extra cost to you."
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { AffiliateProductGrid } from "@/components/affiliate";
 import { AdSlot } from "@/components/ad-slot";
 import { Markdown } from "@/components/markdown";
+import { SectionImageGallery } from "@/components/section-image-gallery";
 import { formatDate, getPostBySlug, getRelatedPosts } from "@/lib/content";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -107,9 +108,33 @@ function PostPage() {
         </p>
       </header>
 
-      <div className="container-editorial mt-12 max-w-3xl">
-        <Markdown content={post.content} />
-      </div>
+      {post.coverImage && (
+        <div className="container-editorial mt-12 max-w-4xl">
+          <img
+            src={post.coverImage}
+            alt={post.title}
+            className="w-full rounded-3xl border border-border object-cover shadow-[0_18px_48px_-32px_oklch(0.21_0.012_60/0.45)]"
+          />
+        </div>
+      )}
+
+      {post.sections.length > 0 ? (
+        <div className="container-editorial mt-12 max-w-3xl space-y-14">
+          {post.sections.map((section, index) => (
+            <section key={`${section.heading}-${index}`}>
+              <h2 className="text-2xl leading-snug md:text-[2rem]">{section.heading}</h2>
+              <p className="mt-4 leading-relaxed text-muted-foreground">{section.body}</p>
+              {section.images.length > 0 && (
+                <SectionImageGallery images={section.images} className="mt-6" />
+              )}
+            </section>
+          ))}
+        </div>
+      ) : (
+        <div className="container-editorial mt-12 max-w-3xl">
+          <Markdown content={post.content} />
+        </div>
+      )}
 
       {post.tags.length > 0 && (
         <div className="container-editorial mt-10 flex max-w-3xl flex-wrap gap-2">

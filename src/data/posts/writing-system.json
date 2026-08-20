@@ -1,0 +1,27 @@
+{
+  "id": "005",
+  "slug": "writing-system",
+  "title": "The Writing System Behind Two Posts a Week",
+  "excerpt": "Capture, cluster, draft ugly, edit ruthlessly. The unglamorous workflow that turns scattered notes into a publishing habit.",
+  "content": "Consistency is not a personality trait. It is a system that survives your worst week.\n\n## Capture everything, judge nothing\n\nEvery idea goes into one inbox with no filtering. Judgement at capture time kills more essays than writer's block ever will.\n\n## Cluster weekly\n\nOnce a week, group the notes. Three loose notes about pricing become one essay about pricing. The article was already written; it was simply scattered.\n\n## Draft ugly, edit ruthlessly\n\nFirst drafts exist to be wrong in a useful direction. I write them fast, in one sitting, and never edit while writing. Editing is a separate job with a different mood.",
+  "coverImage": null,
+  "category": "Writing",
+  "tags": [
+    "writing",
+    "workflow",
+    "habits"
+  ],
+  "author": {
+    "name": "Shruti Sohi",
+    "role": "Writer & independent developer",
+    "avatar": null
+  },
+  "publishedAt": "2026-05-29T09:00:00.000Z",
+  "updatedAt": "2026-05-29T09:00:00.000Z",
+  "readingTime": "8 min read",
+  "featured": false,
+  "status": "published",
+  "seoTitle": "The Writing System Behind Two Posts a Week — Shruti Sohi",
+  "seoDescription": "Capture, cluster, draft ugly, edit ruthlessly. The unglamorous workflow that turns scattered notes into a publishing habit.",
+  "canonicalUrl": "/blog/writing-system"
+}

@@ -250,7 +250,7 @@ function createSearchablePost(post: Post) {
     excerpt: post.excerpt,
     category: post.category,
     tags: post.tags.join(" "),
-    content: stripMarkdown(post.content),
+    content: getArticleSearchText(post),
   };
 }
 
@@ -366,6 +366,25 @@ function stripMarkdown(value: string): string {
     .replace(/[#>*_~]/g, " ")
     .replace(/[-]{3,}/g, " ")
     .replace(/\s+/g, " ")
+    .trim();
+}
+
+function getArticleSearchText(post: Post): string {
+  if (post.sections.length === 0) {
+    return stripMarkdown(post.content);
+  }
+
+  return post.sections
+    .map((section) =>
+      [
+        section.heading,
+        section.body,
+        ...section.images.flatMap((image) => [image.alt, image.caption ?? ""]),
+      ]
+        .filter(Boolean)
+        .join(" "),
+    )
+    .join("\n")
     .trim();
 }
 

@@ -1,0 +1,27 @@
+{
+  "id": "006",
+  "slug": "shipping-side-projects",
+  "title": "Ship the Side Project in Fourteen Days or Kill It",
+  "excerpt": "A hard deadline is the cheapest form of product management. How a two-week constraint improved everything I build.",
+  "content": "The graveyard of unfinished side projects is not a talent problem. It is a scope problem wearing a talent costume.\n\n## Fourteen days, one sentence\n\nBefore writing a line of code, the project must fit in one sentence and two weeks. If it does not fit, it is not a side project — it is a company, and it deserves a different plan.\n\n## Cut features, never quality\n\nThe temptation under deadline is to ship something sloppy and broad. Do the opposite: ship something narrow and beautiful. Narrow ships; broad rots.\n\n## Launch before you are ready\n\nReady is a feeling that arrives roughly six weeks after the useful moment to launch has passed.",
+  "coverImage": null,
+  "category": "Engineering",
+  "tags": [
+    "side projects",
+    "shipping",
+    "scope"
+  ],
+  "author": {
+    "name": "Shruti Sohi",
+    "role": "Writer & independent developer",
+    "avatar": null
+  },
+  "publishedAt": "2026-05-11T09:00:00.000Z",
+  "updatedAt": "2026-05-11T09:00:00.000Z",
+  "readingTime": "6 min read",
+  "featured": false,
+  "status": "published",
+  "seoTitle": "Ship the Side Project in Fourteen Days or Kill It — Shruti Sohi",
+  "seoDescription": "A hard deadline is the cheapest form of product management. How a two-week constraint improved everything I build.",
+  "canonicalUrl": "/blog/shipping-side-projects"
+}

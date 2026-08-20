@@ -1,0 +1,27 @@
+{
+  "id": "003",
+  "slug": "javascript-patterns-2026",
+  "title": "Five JavaScript Patterns I Reach For Every Single Week",
+  "excerpt": "Small, boring, durable patterns that survive framework churn — from result objects to narrow module boundaries.",
+  "content": "Frameworks come and go. The patterns below have followed me across four of them, and they are the closest thing I have to a personal standard library.\n\n## 1. Return results, do not throw for expected failure\n\nAn empty search result is not exceptional. Reserve exceptions for genuinely broken states and return a plain object with a status field for everything you predicted.\n\n## 2. Narrow the module boundary\n\nA module should export the smallest possible surface. Everything else stays private. The test is simple: if you can rewrite the internals without touching a caller, the boundary is right.\n\n## 3. Derive, do not duplicate\n\nState that can be computed should be computed. Every copy of a value is a future bug waiting for the two copies to disagree.\n\n## 4. Name booleans as questions\n\nisLoading, hasAccess, shouldRetry. A boolean whose name does not read as a question will eventually be inverted by someone in a hurry.\n\n## 5. Make the slow path visible\n\nWrap network work in a named function so that a stack trace tells a story. Anonymous callbacks are cheap to write and expensive to debug.",
+  "coverImage": null,
+  "category": "Engineering",
+  "tags": [
+    "javascript",
+    "architecture",
+    "patterns"
+  ],
+  "author": {
+    "name": "Shruti Sohi",
+    "role": "Writer & independent developer",
+    "avatar": null
+  },
+  "publishedAt": "2026-07-06T09:00:00.000Z",
+  "updatedAt": "2026-07-06T09:00:00.000Z",
+  "readingTime": "6 min read",
+  "featured": false,
+  "status": "published",
+  "seoTitle": "Five JavaScript Patterns I Reach For Every Single Week — Shruti Sohi",
+  "seoDescription": "Small, boring, durable patterns that survive framework churn — from result objects to narrow module boundaries.",
+  "canonicalUrl": "/blog/javascript-patterns-2026"
+}

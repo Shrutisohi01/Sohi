@@ -1,11 +1,15 @@
-import postsData from "@/data/posts.json";
 import { postSchema, type Post, type PostSource } from "./types";
 
 /**
- * Local JSON data source. Swap this module for a MongoDB-backed source later;
- * nothing outside the content layer imports posts.json.
+ * Local JSON data source. Each post now lives in its own JSON file under
+ * `src/data/posts/`, and Vite bundles them statically at build time.
  */
-const parsed: Post[] = postSchema.array().parse(postsData);
+const postModules = import.meta.glob("../../data/posts/*.json", {
+  eager: true,
+  import: "default",
+}) as Record<string, unknown>;
+
+const parsed: Post[] = Object.values(postModules).map((post) => postSchema.parse(post));
 
 export const jsonPostSource: PostSource = {
   all: () => parsed,
